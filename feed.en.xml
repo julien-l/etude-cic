@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Study Guide for the Canadian Citizenship Test</title>
+    <link>https://julien-l.github.io/etude-cic/</link>
+    <atom:link href="https://julien-l.github.io/etude-cic/feed.en.xml" rel="self" type="application/rss+xml"/>
+    <language>en-en</language>
+    <copyright>&#169; Citizenship and Immigration Canada, 2012</copyright>
+    <itunes:author>Citizenship and Immigration Canada</itunes:author>
+    <description>
+      Discover Canada – The Rights and Responsibilities of Citizenship.
+    </description>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://media.githubusercontent.com/media/julien-l/etude-cic/refs/heads/gh-pages/feuillederable.png" />
+    <itunes:category text="Education">
+      <itunes:category text="Courses"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+
+    <item>
+      <title>Notice: Third-party citizenship study guides, tests and questions</title>
+      <itunes:title>Notice: Third-party citizenship study guides, tests and questions</itunes:title>
+      <description>Notice: Third-party citizenship study guides, tests and questions</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/notice.html</link>
+      <itunes:episode>1</itunes:episode>
+      <enclosure
+        length="692182" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/01-notice.mp3"
+      />
+      <guid>92ce6d43-159a-4fbc-8670-7cc6e4c47f36</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>The Oath of Citizenship</title>
+      <itunes:title>The Oath of Citizenship</itunes:title>
+      <description>The Oath of Citizenship</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/oath-citizenship.html</link>
+      <itunes:episode>2</itunes:episode>
+      <enclosure
+        length="2647607" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/02-the-oath-of-citizenship.mp3"
+      />
+      <guid>aa386692-9f4f-4768-8dd1-f9ad0cba7da7</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>110</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Message to Our Readers</title>
+      <itunes:title>Message to Our Readers</itunes:title>
+      <description>Message to Our Readers</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/message-readers.html</link>
+      <itunes:episode>3</itunes:episode>
+      <enclosure
+        length="3537877" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/03-message-to-our-readers.mp3"
+      />
+      <guid>f96c0de5-60a0-4304-84a6-2458cc295516</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>147</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Applying for Citizenship</title>
+      <itunes:title>Applying for Citizenship</itunes:title>
+      <description>Applying for Citizenship</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/applying-citizenship.html</link>
+      <itunes:episode>4</itunes:episode>
+      <enclosure
+        length="4550387" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/04-applying-for-citizenship.mp3"
+      />
+      <guid>d155e7bf-29e5-4285-bac8-fbb1624ddaad</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>190</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Rights and Responsibilities of Citizenship</title>
+      <itunes:title>Rights and Responsibilities of Citizenship</itunes:title>
+      <description>Rights and Responsibilities of Citizenship</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/rights-resonsibilities-citizenship.html</link>
+      <itunes:episode>5</itunes:episode>
+      <enclosure
+        length="10056165" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/05-rights-and-responsibilities.mp3"
+      />
+      <guid>629d8ef1-bdf7-49a3-b91d-e776c91cc647</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>419</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Who We Are</title>
+      <itunes:title>Who We Are</itunes:title>
+      <description>Who We Are</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/who-are-canadians.html</link>
+      <itunes:episode>6</itunes:episode>
+      <enclosure
+        length="16430863" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/06-who-we-are.mp3"
+      />
+      <guid>520cbbaf-f902-4696-aeba-17c605675792</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>685</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Canada&apos;s History</title>
+      <itunes:title>Canada&apos;s History</itunes:title>
+      <description>Canada&apos;s History</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-history.html</link>
+      <itunes:episode>7</itunes:episode>
+      <enclosure
+        length="59285267" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/07-canada-history.mp3"
+      />
+      <guid>edd39666-fe01-458f-b4ba-bbf4f6040dd6</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>2470</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Modern Canada</title>
+      <itunes:title>Modern Canada</itunes:title>
+      <description>Modern Canada</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/modern-canada.html</link>
+      <itunes:episode>8</itunes:episode>
+      <enclosure
+        length="22101527" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/08-modern-canada.mp3"
+      />
+      <guid>36a64b62-d813-4592-9f32-679242006209</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>921</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>How Canadians Govern Themselves</title>
+      <itunes:title>How Canadians Govern Themselves</itunes:title>
+      <description>How Canadians Govern Themselves</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/how-canadians-govern-themselves.html</link>
+      <itunes:episode>9</itunes:episode>
+      <enclosure
+        length="11157071" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/09-how-canadians-govern-themselves.mp3"
+      />
+      <guid>b57b1de6-4b11-43fc-b2b4-96b30a7b8550</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>465</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Federal Elections</title>
+      <itunes:title>Federal Elections</itunes:title>
+      <description>Federal Elections</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/federal-elections.html</link>
+      <itunes:episode>10</itunes:episode>
+      <enclosure
+        length="19149903" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/10-federal-elections.mp3"
+      />
+      <guid>b1d5d77a-e529-4533-8004-7bf6ece0602f</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>798</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>The Justice System</title>
+      <itunes:title>The Justice System</itunes:title>
+      <description>The Justice System</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/justice-system.html</link>
+      <itunes:episode>11</itunes:episode>
+      <enclosure
+        length="5793600" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/11-the-justice-system.mp3"
+      />
+      <guid>20410d0f-5a7d-48f2-8040-4260bc64cb66</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>241</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Canadian Symbols</title>
+      <itunes:title>Canadian Symbols</itunes:title>
+      <description>Canadian Symbols</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadian-symbols.html</link>
+      <itunes:episode>12</itunes:episode>
+      <enclosure
+        length="21247017" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/12-canadian-symbols.mp3"
+      />
+      <guid>2e234c9a-1f56-4f06-912e-1a454b19526f</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>885</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Canada&apos;s Economy</title>
+      <itunes:title>Canada&apos;s Economy</itunes:title>
+      <description>Canada&apos;s Economy</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-economy.html</link>
+      <itunes:episode>13</itunes:episode>
+      <enclosure
+        length="4635643" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/13-canadas-economy.mp3"
+      />
+      <guid>c7254358-3659-420a-8044-4a4c06eed7a3</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>193</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Canada&apos;s Regions</title>
+      <itunes:title>Canada&apos;s Regions</itunes:title>
+      <description>Canada&apos;s Regions</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-regions.html</link>
+      <itunes:episode>14</itunes:episode>
+      <enclosure
+        length="20816307" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/14-canadas-regions.mp3"
+      />
+      <guid>78971655-a418-434c-86ee-b62cf1a5ec37</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>867</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Study Questions</title>
+      <itunes:title>Study Questions</itunes:title>
+      <description>Study Questions</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/study-questions.html</link>
+      <itunes:episode>15</itunes:episode>
+      <enclosure
+        length="7685071" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/15-study-questions.mp3"
+      />
+      <guid>635acecc-ee17-4a9a-86be-58802ee071a6</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>320</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>For More Information</title>
+      <itunes:title>For More Information</itunes:title>
+      <description>For More Information</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/more-information.html</link>
+      <itunes:episode>16</itunes:episode>
+      <enclosure
+        length="29063064" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/16-for-more-information.mp3"
+      />
+      <guid>2798ada6-01b5-481f-8630-f9bc01f5b2d4</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>1211</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Authorities</title>
+      <itunes:title>Authorities</itunes:title>
+      <description>Authorities</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/authorities.html</link>
+      <itunes:episode>17</itunes:episode>
+      <enclosure
+        length="2776946" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/17-authorities.mp3"
+      />
+      <guid>91bad068-aa98-49b0-8fe7-49590bade6c1</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>174</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Memorable Quotes</title>
+      <itunes:title>Memorable Quotes</itunes:title>
+      <description>Memorable Quotes</description>
+      <link>https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/memorable-quotes.html</link>
+      <itunes:episode>18</itunes:episode>
+      <enclosure
+        length="1080450" 
+        type="audio/mpeg" 
+        url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/18-memorable-quotes.mp3"
+      />
+      <guid>ca403a22-bf84-4c2a-80f6-73f48dd78793</guid>
+      <pubDate>Wed, 17 Aug 2016 12:00:00 PDT</pubDate>
+      <itunes:duration>68</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+  </channel>
+</rss>

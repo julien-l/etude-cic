@@ -1,18 +1,26 @@
-[tool.poetry]
+[project]
 name = "feed"
 version = "0.1.0"
 description = ""
-authors = ["Julien Lemaitre <jlnait3@gmail.com>"]
+authors = [{ name = "Julien Lemaitre", email = "jlnait3@gmail.com" }]
+requires-python = ">=3.12,<4"
 readme = "README.md"
-package-mode = false
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+    "mutagen>=1.47.0,<2",
+    "pyyaml>=6.0.2,<7",
+    "requests>=2.32.3,<3",
+    "jinja2>=3.1.4,<4",
+]
 
-[tool.poetry.dependencies]
-python = "^3.12"
-mutagen = "^1.47.0"
-pyyaml = "^6.0.2"
-requests = "^2.32.3"
-jinja2 = "^3.1.4"
+[tool.uv]
+package = false
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"

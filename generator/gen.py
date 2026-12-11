@@ -1,11 +1,36 @@
+import argparse
 import yaml
 import requests
 import tempfile
+from types import MappingProxyType
 from urllib.parse import urlparse
 from pathlib import Path
 from mutagen.mp3 import MP3
 import uuid
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+EPISODE_FILES = MappingProxyType({
+    "en": "episodes.en.yml",
+    "fr": "episodes.yml",
+})
+
+TEMPLATE_FILES = MappingProxyType({
+    "en": "feed.en.xml.jinja",
+    "fr": "feed.xml.jinja",
+})
+
+FEED_FILES = {
+    "en": "feed.en.xml",
+    "fr": "feed.xml",
+}
+
+parser = argparse.ArgumentParser()
+parser.add_argument("-l", "--lang", choices=EPISODE_FILES.keys(), default="fr", help="Language, 'fr' or 'en'")
+args = parser.parse_args()
+
+episode_file = EPISODE_FILES[args.lang]
+template_file = TEMPLATE_FILES[args.lang]
+feed_file = FEED_FILES[args.lang]
 
 
 class Mp3Info:
@@ -52,11 +77,11 @@ def generate(yaml_file, tmp_dir):
 
 
 tmp_dir = tempfile.TemporaryDirectory()
-episodes = [x for x in generate("episodes.yml", tmp_dir)]
+episodes = [x for x in generate(episode_file, tmp_dir)]
 
 env = Environment(loader=FileSystemLoader("templates"), autoescape=select_autoescape())
-template = env.get_template("feed.xml.jinja")
+template = env.get_template(template_file)
 feed = template.render(episodes=episodes)
 
-with open("feed.xml", "w") as file:
+with open(feed_file, "w") as file:
     file.write(feed)
